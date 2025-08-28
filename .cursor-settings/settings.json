@@ -1,0 +1,6 @@
+{
+  "ai.enabled": false,
+  "ai.codeCompletion.enabled": false,
+  "ai.autoComplete.enabled": false,
+  "ai.chat.enabled": false
+}

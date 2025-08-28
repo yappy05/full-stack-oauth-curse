@@ -1,0 +1,75 @@
+{
+  // Основные настройки редактора
+  "editor.fontFamily": "JetBrains Mono, Menlo, Monaco, 'Courier New', monospace",
+  "editor.fontSize": 14,
+  "editor.lineHeight": 1.5,
+  "editor.rulers": [80, 100],
+  "editor.tabSize": 2,
+  "editor.insertSpaces": true,
+  "editor.formatOnSave": true,
+  "editor.codeActionsOnSave": {
+    "source.fixAll.eslint": "explicit"
+  },
+
+  // Отключение всех inline подсказок
+  "editor.inlineSuggest.enabled": false,
+  "editor.inlineCompletions.enabled": false,
+  "editor.suggest.inline": false,
+  "editor.suggest.showInlineDetails": false,
+  "editor.hover.enabled": false,
+  "editor.parameterHints.enabled": false,
+  "editor.quickSuggestions": {
+    "other": false,
+    "comments": false,
+    "strings": false
+  },
+  "editor.suggestOnTriggerCharacters": false,
+
+  // Отключение AI подсказок
+  "editor.inlineCompletionsAccessibility": false,
+  "github.copilot.enable": false,
+  "github.copilot.inlineSuggest.enable": false,
+
+  // Настройки терминала
+  "terminal.integrated.fontFamily": "JetBrains Mono",
+  "terminal.integrated.fontSize": 13,
+
+  // TypeScript
+  "typescript.suggest.enabled": false,
+  "typescript.suggestionActions.enabled": false,
+  "typescript.suggest.completeFunctionCalls": false,
+
+  // JavaScript
+  "javascript.suggest.enabled": false,
+  "javascript.suggestionActions.enabled": false,
+
+  // ESLint
+  "eslint.validate": ["javascript", "typescript"],
+  "eslint.format.enable": true,
+
+  // Prettier
+  "prettier.singleQuote": true,
+  "prettier.trailingComma": "all",
+  "prettier.printWidth": 100,
+
+  // Files
+  "files.autoSave": "afterDelay",
+  "files.autoSaveDelay": 1000,
+  "files.exclude": {
+    "**/.git": true,
+    "**/.DS_Store": true,
+    "**/node_modules": true,
+    "**/dist": true
+  },
+
+  // Git
+  "git.enableSmartCommit": true,
+  "git.confirmSync": false,
+  "git.autofetch": true,
+
+  // Специфичные настройки для NestJS
+  "[typescript]": {
+    "editor.defaultFormatter": "esbenp.prettier-vscode"
+  },
+  "material-icon-theme.activeIconPack": "nest"
+}
